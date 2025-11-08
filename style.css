@@ -1,0 +1,126 @@
+:root {
+  --fundo: #f5f5f5;
+  --texto: #111;
+  --caixa: #ffffff;
+  --botao: #0072ff;
+  --botao-hover: #0055cc;
+  --borda: #ddd;
+}
+
+[data-theme="dark"] {
+  --fundo: #1b1f2a;
+  --texto: #fff;
+  --caixa: #232a3b;
+  --botao: #00c6ff;
+  --botao-hover: #009ed9;
+  --borda: #333;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: var(--fundo);
+  color: var(--texto);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 30px;
+  min-height: 100vh;
+  transition: background 0.4s, color 0.4s;
+}
+
+.container {
+  max-width: 450px;
+  width: 100%;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.theme-toggle {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 10px;
+}
+
+#toggleTema {
+  background: var(--botao);
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#toggleTema:hover {
+  background: var(--botao-hover);
+}
+
+.calculator {
+  background: var(--caixa);
+  border: 1px solid var(--borda);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 10px #0002;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: 500;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--borda);
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  margin-top: 5px;
+  background: var(--fundo);
+  color: var(--texto);
+  transition: background 0.3s;
+}
+
+button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: var(--botao);
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: var(--botao-hover);
+}
+
+.result {
+  background: var(--fundo);
+  border: 1px solid var(--borda);
+  padding: 12px;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 20px;
+  transition: background 0.3s;
+}
+
+canvas {
+  margin-top: 25px;
+  background: var(--fundo);
+  border-radius: 10px;
+  padding: 10px;
+}
+
+@media (max-width: 500px) {
+  body {
+    padding: 15px;
+  }
+}
